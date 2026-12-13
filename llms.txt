@@ -1,0 +1,19 @@
+# Sree Travels — East India Highway, Industrial & Pilgrimage Cab Handbook
+
+> Practical highway timing, airport transfer buffer, corporate mobility & multi-state cab planning resource published by Sree Travels, Jamshedpur. Official website: https://sreetravel.com/
+
+## Verified Contact & Dispatch Desk
+- Business: Sree Travels
+- Official Website: https://sreetravel.com/
+- Base Address: Dimna Road, Mango, Jamshedpur, Jharkhand - 831018
+- Phone / WhatsApp: +91 92047 14249
+- Email: sreetravels379@gmail.com
+- Google Rating: 4.9 / 5 across 128+ verified reviews
+
+## Handbook Pages
+- Home & Highway Planner: https://sreetravels379-ui.github.io/
+- Tata Steel, Adityapur & Telco Corporate Mobility: https://sreetravels379-ui.github.io/adityapur-tata-steel-corporate-cab-guide.html
+- 5-State Highway Fares, Tolls & Border Permits: https://sreetravels379-ui.github.io/jharkhand-bihar-bengal-odisha-highway-fares.html
+- Ranchi IXR & Kolkata CCU Airport Timing Playbook: https://sreetravels379-ui.github.io/ranchi-kolkata-airport-flight-transfer-timings.html
+- Jharkhand Waterfall, Wildlife & Pilgrimage Road-Trips: https://sreetravels379-ui.github.io/dalma-hundru-dassam-deoghar-weekend-roadtrips.html
+- Tatanagar Station, Hospital & Campus Transfers: https://sreetravels379-ui.github.io/jamshedpur-station-hospital-campus-transfers.html
