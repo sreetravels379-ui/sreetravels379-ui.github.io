@@ -81,11 +81,11 @@
       var pTime = (document.getElementById("bfTime") || {}).value || "Flexible";
 
       name = name.trim();
-      phone = phone.replace(/D/g, "").slice(-10);
+      phone = phone.replace(/\D/g, "").slice(-10);
       pickup = pickup.trim();
       drop = drop.trim();
 
-      if (name.length < 2 || !/^[6-9]d{9}$/.test(phone) || !pickup || !drop || !pDate) {
+      if (name.length < 2 || !/^[6-9]\d{9}$/.test(phone) || !pickup || !drop || !pDate) {
         statusBox.className = "bf-status show error";
         statusBox.innerHTML = "<strong>Please check your details:</strong> Enter your name, valid 10-digit mobile number, pickup, drop, and date.";
         return;
